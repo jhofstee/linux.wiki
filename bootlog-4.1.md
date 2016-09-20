@@ -1,3 +1,4 @@
+<code>
 U-Boot SPL 2013.01.01-00022-g463c873-dirty (Sep 17 2016 - 14:32:53)
 
 
@@ -251,3 +252,4 @@ Starting kernel ...
 [    3.958620] VFS: Mounted root (ubifs filesystem) readonly on device 0:15.
 [    3.968182] devtmpfs: mounted
 [    3.972810] Freeing unused kernel memory: 440K (c0890000 - c08fe000)
+</code>
