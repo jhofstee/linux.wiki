@@ -17,13 +17,13 @@ make bpp3_config
 To enter u-boot, see https://github.com/victronenergy/venus/wiki/ccgx-booting-and-buttons
 
 make the build output available by tftp, I typically do something like this.
-cd /srv/tfpd
-mkdir ccgx
-cd ccgx
-ln -s ~/software/linux/arch/arm/boot/dts/am3517-ccgx.dtb .
-ln -s ~/software/linux/arch/arm/boot/zImage .
-ln -s ~/software/u-boot/u-boot.img .
-ln -s ~/software/u-boot/MLO .
+	cd /srv/tfpd
+	mkdir ccgx
+	cd ccgx
+	ln -s ~/software/linux/arch/arm/boot/dts/am3517-ccgx.dtb .
+	ln -s ~/software/linux/arch/arm/boot/zImage .
+	ln -s ~/software/u-boot/u-boot.img .
+	ln -s ~/software/u-boot/MLO .
 
 Updating u-boot
 ---------------
