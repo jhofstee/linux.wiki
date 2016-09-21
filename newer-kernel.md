@@ -32,9 +32,9 @@ setenv ipaddr 10.0.0.250
 ping $serverip
 saveenv
 
-    tftp 80000000 ccgx/u-boot.img && nand erase.part u-boot && nand write 0x80000000 u-boot
+tftp 80000000 ccgx/u-boot.img && nand erase.part u-boot && nand write 0x80000000 u-boot
 not needed for this change:
-    nandecc hw && tftp 80000000 ccgx/MLO && nand erase.part MLO && nand write 0x80000000 MLO
+nandecc hw && tftp 80000000 ccgx/MLO && nand erase.part MLO && nand write 0x80000000 MLO
 
 Compiling linux
 ---------------
